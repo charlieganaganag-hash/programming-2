@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Academic Dashboard</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
+        <h1>Andrea's Student Portal</h1>
+        <p>My Academic Journey</p>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#schedule">Class Schedule</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#reminders">Reminders</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- STUDENT INFORMATION -->
+        <section id="dashboard">
+            <h2>Student Academic Dashboard</h2>
+            <p class="welcome">Welcome back, Andrea Nicole G. Yamzon!</p>
+
+            <div class="student-info">
+                <h3>Student Information</h3>
+                <p><strong>Name:</strong> Andrea Nicole G. Yamzon</p>
+                <p><strong>Course:</strong> BS Information Technology</p>
+                <p><strong>Year Level:</strong> First Year</p>
+                <p><strong>Section:</strong> BSIT-IA</p>
+                <p><strong>Academic Year:</strong> 2026–2027</p>
+                <p><strong>Semester:</strong> First Semester</p>
+            </div>
+
+            <!-- ACADEMIC OVERVIEW -->
+            <h3>Academic Overview</h3>
+
+            <div class="cards">
+                <div class="card">
+                    <h2>5</h2>
+                    <p>Total Enrolled Subjects</p>
+                </div>
+
+                <div class="card">
+                    <h2>15</h2>
+                    <p>Total Academic Units</p>
+                </div>
+
+                <div class="card">
+                    <h2>3</h2>
+                    <p>Pending Activities</p>
+                </div>
+
+                <div class="card">
+                    <h2>8</h2>
+                    <p>Completed Activities</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENROLLED SUBJECTS -->
+        <section id="subjects">
+            <h2>Enrolled Subjects</h2>
+
+            <table>
+                <tr>
+                    <th>Subject Code</th>
+                    <th>Subject Description</th>
+                    <th>Instructor</th>
+                    <th>Units</th>
+                </tr>
+
+                <tr>
+                    <td>PROG 2</td>
+                    <td>Programming II</td>
+                    <td>Sample Instructor 1</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>GE 1</td>
+                    <td>Understanding the Self</td>
+                    <td>Sample Instructor 2</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>GE 2</td>
+                    <td>Purposive Communication</td>
+                    <td>Sample Instructor 3</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>MATH 1</td>
+                    <td>Mathematics in the Modern World</td>
+                    <td>Sample Instructor 4</td>
+                    <td>3</td>
+                </tr>
+
+                <tr>
+                    <td>IT 101</td>
+                    <td>Introduction to Computing</td>
+                    <td>Sample Instructor 5</td>
+                    <td>3</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- CLASS SCHEDULE -->
+        <section id="schedule">
+            <h2>Weekly Class Schedule</h2>
+
+            <table>
+                <tr>
+                    <th>Day</th>
+                    <th>Subject</th>
+                    <th>Time</th>
+                    <th>Room</th>
+                </tr>
+
+                <tr>
+                    <td>Monday</td>
+                    <td>Programming II</td>
+                    <td>8:00 AM - 10:00 AM</td>
+                    <td>Laboratory 1</td>
+                </tr>
+
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Mathematics</td>
+                    <td>9:00 AM - 10:30 AM</td>
+                    <td>Room 201</td>
+                </tr>
+
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Introduction to Computing</td>
+                    <td>10:00 AM - 12:00 PM</td>
+                    <td>Room 202</td>
+                </tr>
+
+                <tr>
+                    <td>Thursday</td>
+                    <td>Purposive Communication</td>
+                    <td>1:00 PM - 2:30 PM</td>
+                    <td>Room 203</td>
+                </tr>
+
+                <tr>
+                    <td>Friday</td>
+                    <td>Understanding the Self</td>
+                    <td>8:00 AM - 9:30 AM</td>
+                    <td>Room 204</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- ANNOUNCEMENTS -->
+        <section id="announcements">
+            <h2>Announcements</h2>
+
+            <div class="announcement">
+                <h3>Upcoming Prelim Examination</h3>
+                <p>Prepare and review your lessons for the upcoming prelim examination.</p>
+            </div>
+
+            <div class="announcement">
+                <h3>Laboratory Activity Submission</h3>
+                <p>Submit your Programming II activities through GitHub.</p>
+            </div>
+
+            <div class="announcement">
+                <h3>Class Schedule Update</h3>
+                <p>Always check your class schedule for possible changes.</p>
+            </div>
+        </section>
+
+        <!-- ACADEMIC TASK REMINDERS -->
+        <section id="reminders">
+            <h2>Academic Task Reminders</h2>
+
+            <ul class="tasks">
+                <li>
+                    Programming II Activity -
+                    <span class="pending">Pending</span>
+                </li>
+
+                <li>
+                    Mathematics Assignment -
+                    <span class="completed">Completed</span>
+                </li>
+
+                <li>
+                    Reading Assignment -
+                    <span class="pending">Pending</span>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Programming II | Academic Year 2026–2027</p>
+        <p>Developed by Andrea Nicole G. Yamzon</p>
+    </footer>
+
+</body>
+</html>
